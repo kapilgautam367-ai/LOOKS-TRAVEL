@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Looks Travel - Your Trusted Travel Partner</title>
+    <style>
+        /* Global Styling */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            color: #333;
+            line-height: 1.6;
+            background: url('your-background-image.jpg') no-repeat center center fixed;
+            background-size: cover;
+        }
+
+        /* Overlay for readability */
+        .overlay {
+            background-color: rgba(255,255,255,0.95);
+            min-height: 100vh;
+            padding: 0 20px 50px 20px;
+        }
+
+        header {
+            background-color: rgba(0,64,128,0.9);
+            color: #fff;
+            text-align: center;
+            padding: 50px 20px;
+            border-bottom: 4px solid #ff9900;
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.3em;
+            font-weight: 400;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 30px;
+            background-color: #fff;
+            border-radius: 12px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        section h2 {
+            color: #004080;
+            font-size: 2em;
+            margin-bottom: 15px;
+            border-bottom: 3px solid #004080;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        p {
+            font-size: 1.1em;
+            margin-bottom: 15px;
+        }
+
+        ul {
+            list-style: disc inside;
+            margin-bottom: 20px;
+        }
+
+        ul li {
+            margin-bottom: 10px;
+        }
+
+        strong {
+            color: #004080;
+        }
+
+        a {
+            color: #004080;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        marquee {
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background-color: #004080;
+            color: #fff;
+        }
+
+        footer a {
+            color: #ffcc00;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+            section {
+                margin: 20px auto;
+                padding: 20px;
+            }
+        }/* Navigation Styles */
+.navbar {
+    position: sticky;
+    top: 0;
+    background: rgba(0,64,128,0.95);
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.navbar ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 10px 0;
+}
+
+.navbar ul li {
+    margin: 0 25px;
+    position: relative;
+}
+
+.navbar ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+    padding: 8px 0;
+    transition: 0.3s;
+    position: relative;
+}
+
+/* Underline animation */
+.navbar ul li a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 3px;
+    background-color: #ffcc00;
+    transition: width 0.3s ease;
+}
+
+.navbar ul li a:hover::after,
+.navbar ul li a.active::after {
+    width: 100%;
+}
+
+/* Hover color change */
+.navbar ul li a:hover {
+    color: #ffcc00;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .navbar ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    .navbar ul li {
+        margin: 10px 0;
+    }
+}
+
+
+        
+    </style>
+</head>
+<body>
+    
+       <!-- Navigation -->
+<nav class="navbar">
+    <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="aboutus.html">About Us</a></li>
+        <li><a href="inf.html">Your Need</a></li>
+        <li><a href="tickets.html">Tickets</a></li>
+    </ul>
+</nav>
+ 
+    <div class="overlay">
+        <!-- Header -->
+        <header>
+            <h1>Looks Travel</h1>
+            <p>Your Trusted Travel Partner for Seamless Journeys</p>
+        </header>
+
+        <!-- About Us Section with Marquee -->
+        <section>
+            <marquee behavior="scroll" direction="left" scrollamount="6" style="font-size: 1.2em; color: #ff6600; margin-bottom: 20px;">
+                Travel with Confidence, Comfort, and Care with Looks Travel!
+            </marquee>
+
+            <h2>About Us</h2>
+
+            <p>Welcome to <strong>Looks Travel</strong>, your trusted travel partner for unforgettable journeys. Our mission is to provide travelers with <strong>safe, reliable, and seamless travel experiences</strong>, whether it’s flights, visas, or complete vacation packages.</p>
+
+            <p>We specialize in flight bookings from Korea and other countries to Nepal, offering <strong>multiple airline options at competitive prices</strong>. Our experienced team ensures timely bookings and smooth travel for every client.</p>
+
+            <p>In addition to flight services, we provide comprehensive visa assistance, including <strong>Japan visit visas from Korea</strong>. From guidance on required documents to step-by-step support, we make the process simple and worry-free.</p>
+
+            <p>At <strong>Looks Travel</strong>, customer satisfaction is our top priority. We believe in <strong>honest service, transparent pricing, and continuous support</strong> before, during, and after your journey.</p>
+
+            <p>Whether traveling for work, family, or leisure, <strong>Looks Travel</strong> is here to ensure your journey is <strong>safe, comfortable, and memorable</strong>.</p>
+
+            <marquee behavior="scroll" direction="right" scrollamount="4" style="font-size: 1.1em; color: #004080; margin-top: 20px;">
+                Your Journey. Our Commitment. Experience Travel Like Never Before!
+            </marquee>
+        </section>
+
+        <!-- Your Needs Section -->
+        <section>
+            <h2>Your Needs</h2>
+            <p>At <strong>Looks Travel</strong>, we understand that every traveler has unique needs. Whether you’re booking flights, arranging visas, or planning a complete vacation package, we provide personalized solutions to make your journey smooth and stress-free.</p>
+        </section>
+
+        <!-- Flight Bookings Section -->
+        <section>
+            <h2>Flight Bookings</h2>
+            <p>We offer easy and reliable flight ticket booking services from Korea and other countries to Nepal. Choose from multiple airlines at competitive prices and enjoy a smooth booking experience guided by our experienced team.</p>
+        </section>
+
+        <!-- Visa Services Section -->
+        <section>
+            <h2>Visa Services</h2>
+            <p>Planning to visit Japan or other countries? Our visa assistance services ensure you have all the correct documents and guidance to make the application process simple and efficient. We stay updated with the latest rules so you can travel worry-free.</p>
+        </section>
+
+        <!-- Travel Packages Section -->
+        <section>
+            <h2>Travel Packages</h2>
+            <p>Explore Nepal with our specially curated travel packages. Whether it’s adventure, leisure, or family trips, we offer customizable tours to match your preferences and budget. Every package is designed for comfort, safety, and unforgettable experiences.</p>
+        </section>
+
+        <!-- Customer Support Section -->
+        <section>
+            <h2>Customer Support</h2>
+            <p>Our customer-first approach means we are available to answer your queries, resolve issues, and provide support before, during, and after your travel. Your satisfaction is our highest priority.</p>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section>
+            <h2>Why Choose Us</h2>
+            <ul>
+                <li>Reliable and professional service</li>
+                <li>Affordable and transparent pricing</li>
+                <li>Expert guidance on flights and visas</li>
+                <li>Personalized travel solutions</li>
+                <li>24/7 customer support</li>
+            </ul>
+        </section>
+
+        <!-- Get in Touch Section -->
+        <section>
+            <h2>Get in Touch</h2>
+            <p>Ready to plan your next trip? Contact <strong>Looks Travel</strong> today and let us make your journey effortless, safe, and memorable.</p>
+            <p>Email: <a href="mailto:kapilgautam367@gmail.com">kapilgautam367@gmail.com</a> | Phone: <a href="tel:+9779762219660">+977-9762219660</a></p>
+<p>Email: <a href="mailto:looks.travel.kr@gmail.com">looks.travel.kr@gmail.com</a> |Phone: <a href="tel:+821058055120">+821058055120</a> </p> </section>
+</section>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; 2026 Looks Travel. All Rights Reserved.</p>
+            <p>Email: <a href="mailto:kapilgautam367@gmail.com">kapilgautam367@gmail.com</a> | Phone: <a href="tel:+9779762219660">+977-9762219660</a></p>
+        </footer>
+    </div>
+</body>
+</html>
